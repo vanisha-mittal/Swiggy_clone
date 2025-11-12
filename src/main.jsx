@@ -10,7 +10,7 @@ import Cart from './components/Cart.jsx';
 import Offers from './components/Offers.jsx';
 import Body from './components/Body.jsx';
 import Error from './components/Error.jsx';
-import RestaurantDetails from './components/RestaurantDetails.jsx';
+// import RestaurantDetails from './components/RestaurantDetails.jsx';
 
 const appRouter=createBrowserRouter([
   {
@@ -34,10 +34,11 @@ const appRouter=createBrowserRouter([
       },{
         path: '/cart',
         element: <Cart/>
-      },{
-        path: '/restaurant/:id',
-        element: <RestaurantDetails/>
-      }
+      },
+      // {
+      //   path: '/restaurant/:id',
+      //   element: <RestaurantDetails/>
+      // }
     ]
   }
 ]);

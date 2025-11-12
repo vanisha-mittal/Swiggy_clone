@@ -13,6 +13,7 @@
 //             setRestDetail(resp.data.data.cards[1].card.card.gridElements.infoWithStyle.restaurants)
 //         }
 //         calling()
+
 //     },[])
     
 
@@ -26,7 +27,7 @@
 //                 <RestaurantCard restaurant={restaurant} />
 //               )
 //             })
-//            }
+//            } 
 //         </div>
 //     )
 // }
